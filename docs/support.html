@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="感谢你愿意支持我的作品。欢迎反馈与分享。">
+  <title>支持开发者</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f7f5;
+      --fg: #242725;
+      --muted: #646c66;
+      --accent: #587564;
+      --line: #d9ded9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #191d1a; --fg: #e9ede9; --muted: #a9b4ac; --accent: #a0c3aa; --line: #363f38; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 40px 26px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { width: 100%; max-width: 440px; }
+    .heart { display: block; width: 38px; height: 38px; color: var(--accent); margin-bottom: 32px; }
+    h1 { font-size: clamp(25px, 5vw, 32px); line-height: 1.5; font-weight: 650; letter-spacing: -.035em; margin: 0 0 24px; }
+    p { font-size: 16px; line-height: 1.95; margin: 0 0 16px; }
+    .closing { color: var(--muted); margin: 28px 0 0; }
+    hr { border: 0; border-top: 1px solid var(--line); width: 36px; margin: 30px 0 0; }
+    footer { color: var(--muted); font-size: 13px; line-height: 1.8; margin-top: 18px; }
+    .projects { margin-top: 28px; }
+    .projects h2 { font-size: 13px; color: var(--muted); font-weight: 500; margin: 0 0 10px; }
+    .projects a { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); color: var(--fg); text-decoration: none; font-size: 15px; }
+    .projects a:hover { color: var(--accent); }
+    .projects small { color: var(--muted); font-size: 12px; }
+  </style>
+</head>
+<body>
+  <main>
+    <svg class="heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+    <h1>感谢你愿意支持我的作品。</h1>
+    <p>我不接受任何形式的捐赠。</p>
+    <p>如果你喜欢这款软件，欢迎向我反馈使用中的问题和建议，也欢迎将它分享给有需要的人。</p>
+    <p>这些对我而言，已经是很好的支持。</p>
+    <p class="closing">希望我的作品能为你的生活带来一点便利。</p>
+    <hr>
+    <footer>—— 西顾</footer>
+    <nav class="projects" aria-label="我的作品">
+      <h2>我的作品</h2>
+      <a href="https://github.com/Meehoan/qieji-release">且记 <small>发行仓库 ↗</small></a>
+      <a href="https://github.com/Meehoan/pure-calculator-release">纯计算器 <small>即将上线 ↗</small></a>
+      <a href="https://ruler.rth1.xyz/">尺子 <small>在线使用 ↗</small></a>
+    </nav>
+  </main>
+</body>
+</html>
