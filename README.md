@@ -46,4 +46,6 @@ Android 8.0 及以上 · 免费 · 无广告 · 暂不接受捐赠
 
 [公开问题反馈](https://github.com/Meehoan/qieji-release/issues) · [电子邮件](mailto:meehoan@proton.me) · [关于且记](ABOUT.md)
 
+[♡ 支持开发者](https://meehoan.github.io/qieji-release/support.html)
+
 公开反馈请使用虚构或已脱敏的复现样例。
