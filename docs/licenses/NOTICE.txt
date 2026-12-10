@@ -1,0 +1,29 @@
+Qieji 1.0 (109) — Third-party notices
+
+The following portions are available under the Apache License, Version 2.0.
+A copy is provided in Apache-2.0.txt.
+
+AndroidX (Android Jetpack), including the Graphics Path native library and
+Compose and Material resources: Copyright The Android Open Source Project
+and contributors. Graphics Path includes portions bearing Copyright 2006
+and 2022 The Android Open Source Project and math code from Google Filament.
+AndroidX Emoji2 includes FlatBuffers metadata code from Google and contributors.
+https://android.googlesource.com/platform/frameworks/support/
+https://github.com/google/filament
+https://github.com/google/flatbuffers
+
+Kotlin standard library: Copyright JetBrains s.r.o. and Kotlin Programming
+Language contributors. Kotlin's collection code includes portions derived
+from GWT, Copyright 2007–2008 Google Inc. Some Kotlin JVM unsigned arithmetic
+code is derived from Guava, Copyright 2011 The Guava Authors.
+https://github.com/JetBrains/kotlin/tree/v2.1.10/license
+
+kotlinx.coroutines: Copyright 2000–2020 JetBrains s.r.o. and Kotlin
+Programming Language contributors, as stated in the 1.7.3 license file.
+https://github.com/Kotlin/kotlinx.coroutines/blob/1.7.3/LICENSE.txt
+
+Guava ListenableFuture: Copyright 2007 The Guava Authors.
+https://central.sonatype.com/artifact/com.google.guava/listenablefuture/1.0
+
+The signed 1.0 APK also contains its original assets/NOTICE.txt and
+assets/APACHE-2.0.txt. The latter includes additional Gradle tool notices.

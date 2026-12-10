@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>且记隐私政策</title>
+<style>
+:root{color-scheme:light dark;--paper:#fafaf9;--text:#202120;--line:#dededb;--link:#286a50}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#111;--text:#f5f5f5;--line:#333;--link:#aed4c3}}
+:root[data-theme=dark]{color-scheme:dark;--paper:#111;--text:#f5f5f5;--line:#333;--link:#aed4c3}
+:root[data-theme=light]{color-scheme:light}
+body{background:var(--paper);color:var(--text);font:16px/1.75 system-ui,sans-serif;margin:0}
+main{max-width:700px;margin:auto;padding:24px clamp(20px,5vw,42px) 48px}
+h1{font-size:clamp(26px,6vw,40px);line-height:1.25;margin:.45em 0 .85em}
+h2{margin:1.65em 0 .45em;border-top:1px solid var(--line);padding-top:.7em;font-size:1.2rem}
+h3{font-size:1.02rem;margin:1.2em 0 .35em}
+p,ul{margin:.55em 0;overflow-wrap:anywhere}ul{padding-left:1.3em}
+a{color:var(--link);text-underline-offset:.17em}
+nav{margin-bottom:16px}
+</style>
+</head>
+<body><main><nav><a href="index.html">且记发行文档</a></nav>
+<h1>且记隐私政策</h1>
+<p>文档版本 1.0 · 自且记 1.0 正式发行之日起生效。</p>
+<p>且记把生活记录保存在你的 Android 设备上，你可以只用本地功能。智能整理在你启用、确认联网授权并保存设置后，才会向所选的 AI 服务商发送待整理内容。你也可以单独确认「测试连接」，即使智能整理尚未启用。测试只使用模型、鉴权信息和极简测试指令，不发送生活档案。</p>
+<h2>一、保存在设备上的信息</h2>
+<ul><li>生活记录、日记和备注，以及捕获时间、时区、补记日期和原文修订历史。</li><li>整理结果和人工修正，包括生活事项、标签、待办、收支、时长、数量和统计所用的关联数据，以及你设置的月度预算。</li><li>界面偏好、功能开关、服务商、模型、接入地区和联网同意状态。API Key 使用 Android Keystore 中的密钥以 AES-GCM 加密后保存在应用私有存储。普通档案数据库有 Android 应用沙箱保护，应用层没有对整个数据库另行加密。</li><li>整理的本地作业和诊断，如候选版本、模型响应、请求配置、标签和旧待办候选、耗时、用量和失败信息。诊断模式控制查看、导出等入口。关闭该模式不会停止本地保存整理历史。</li></ul>
+<p>且记没有由开发者提供的账户、云同步或生活记录服务器。APK 中没有广告、使用统计、崩溃上报或自动检查更新的模块。手动录入、日记、备份和本地统计可以离线使用。</p>
+<h2>二、AI 联网和撤回</h2>
+<p>联网整理默认关闭。启用前，应用会说明接收方、发送内容、历史待办选项和所选服务地区，请你主动确认。允许后，新生活记录及待处理的旧记录可在联网时由后台队列整理。你也可以手动重新整理。发送内容包括该条原文、捕获时间和时区、日期基准、功能设置、有效标签，以及在历史关联开启时匹配的少量旧待办。API Key 作为 HTTPS 请求的鉴权凭证。详细字段、测试连接和服务商政策见<a href="ai-services.html">第三方 AI 服务说明</a>。</p>
+<p>在「菜单 → 设置 → AI 服务配置」关闭智能整理并保存，可停止新整理请求。也可移除密钥，或在服务商控制台撤销密钥。已经发出的请求和数据，由服务商按其适用规则处理。测试连接另行确认，只发送极简测试指令和鉴权信息。</p>
+<p>日记、备注、完整历史档案、本地预算、备份文件、标签颜色和标签固定状态不会作为独立字段发送。若你把这些内容自行写进待整理的原文，原文仍会随该请求发送。请留意财务、健康、行踪、身份信息和他人的隐私。</p>
+<h2>三、系统能力和文件选择</h2>
+<p>网络权限用于连接所选服务商及判断网络状态。后台队列使用 Android WorkManager，合并权限还包括唤醒锁、开机后重新调度、前台服务声明和仅本应用签名可用的动态接收器权限。本版使用系统快捷设置磁贴，提供应用内提醒。应用不申请系统通知、位置、通讯录、相机、麦克风或全盘存储权限。</p>
+<p>导入导出由你在 Android 文件选择器中指定文件或位置。选用云盘或通过浏览器、邮件客户端打开外部页面时，由对应服务处理。应用关闭 Android 云自动备份，并声明将档案和设置等应用数据排除在 Android 设备迁移之外。且记没有配置向其他平台迁移的入口。任何你手动保存或另行复制的文件，仍由你和接收该文件的服务管理。</p>
+<h2>四、查阅、保留、删除与备份</h2>
+<p>你可以在生活、记账、时长和待办中查阅并编辑相应信息。记录移入回收站后退出正常视图，通常可在 30 天内恢复。进入生活主页加载档案时，会清理已满 30 天的回收站记录。也可在回收站手动永久删除。永久删除会清除该记录在当前档案中的原文、版本和关联数据。单独移除流水或待办时，关联原文继续保留，历史或审计痕迹可能仍在档案中。</p>
+<p>在「菜单 → 设置 → 档案备份与恢复」可导出完整 JSON 档案，或用备份替换当前档案。备份含原文、日记、备注、历史候选、整理和诊断资料、标签及预算，应用没有为导出的 JSON 加密。系统偏好和 API Key 不随档案导出。诊断导出也可能含原文和模型响应，请先检查内容。应用无法删除你此前已保存的备份或已提交给第三方的副本。你也可从系统设置清除应用数据，或卸载应用以移除该安装的本地数据。</p>
+<h2>五、反馈、外部服务与联系</h2>
+<p>通过邮件或 GitHub 主动反馈时，维护者可看到你提供的联系方式、描述和附件，用于回复和排查。GitHub Issues 公开可见。请只提交虚构或经脱敏的复现内容。涉及个人信息的查询、更正、删除或投诉，可通过邮箱联系维护者。涉及已传给 AI 服务商的数据，可按其政策提出相应请求。</p>
+<p>且记面向一般用户，未设置年龄核验或监护人账户。未成年人请在监护人指导下使用本地功能。未满十四周岁的用户请由监护人先确认适用规则和所选服务商的年龄要求，再决定是否使用 AI 或向维护者提供个人信息。</p>
+<p>文档随应用版本更新。需重新取得同意时，联网功能会重新提示。正式发行入口和相关文档也可在官方仓库查阅。</p>
+<p>作者及维护者：Meehoan<br>
+联系邮箱：<a href="mailto:meehoan@proton.me">meehoan@proton.me</a><br>
+官方项目：<a href="https://github.com/Meehoan/qieji-release">Meehoan/qieji-release</a></p>
+</main></body></html>

@@ -1,0 +1,19 @@
+name: 功能建议
+description: 说说你想解决的使用问题。
+body:
+  - type: markdown
+    attributes:
+      value: 请使用虚构场景，并避开私人记录、API Key 和未经脱敏的截图。
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景
+      description: 你当时想完成什么？
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 建议的调整
+    validations:
+      required: true

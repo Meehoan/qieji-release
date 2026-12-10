@@ -1,0 +1,26 @@
+name: 问题反馈
+description: 报告可复现的问题，请使用脱敏示例。
+body:
+  - type: markdown
+    attributes:
+      value: |
+        GitHub Issues 公开可见。请勿粘贴 API Key、真实私人记录、完整备份或未经脱敏的日志。涉及隐私，请联系 meehoan@proton.me。
+  - type: input
+    id: environment
+    attributes:
+      label: 且记版本、Android 版本、设备型号
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 如需提供输入，请用虚构的文字重现问题。
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 实际结果与预期结果
+    validations:
+      required: true

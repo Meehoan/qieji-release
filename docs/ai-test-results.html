@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>且记 1.0 智能整理实测</title>
+<style>
+:root{color-scheme:light dark;--paper:#fafaf9;--text:#202120;--line:#dededb;--link:#286a50}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#111;--text:#f5f5f5;--line:#333;--link:#aed4c3}}
+:root[data-theme=dark]{color-scheme:dark;--paper:#111;--text:#f5f5f5;--line:#333;--link:#aed4c3}
+:root[data-theme=light]{color-scheme:light}
+body{background:var(--paper);color:var(--text);font:16px/1.75 system-ui,sans-serif;margin:0}
+main{max-width:700px;margin:auto;padding:24px clamp(20px,5vw,42px) 48px}
+h1{font-size:clamp(26px,6vw,40px);line-height:1.25;margin:.45em 0 .85em}
+h2{margin:1.65em 0 .45em;border-top:1px solid var(--line);padding-top:.7em;font-size:1.2rem}
+h3{font-size:1.02rem;margin:1.2em 0 .35em}
+p,ul{margin:.55em 0;overflow-wrap:anywhere}ul{padding-left:1.3em}
+a{color:var(--link);text-underline-offset:.17em}
+nav{margin-bottom:16px}
+</style>
+</head>
+<body><main><nav><a href="index.html">且记发行文档</a></nav>
+<h1>且记 1.0 智能整理实测</h1>
+<p>2026 年 12 月 10 日，用正式签名的且记 1.0（109）在 Android 15 模拟器上测试。两家服务各整理 24 条虚构生活记录，其中 12 条用于复测，12 条是在本轮首次调用模型前标注的新样例。共 48 次联网调用，全部生成生效版本。</p>
+<h2>整理表现</h2>
+<ul><li><strong>DeepSeek Flash（deepseek-flash）</strong>。已知金额与资金方向 3/4，期限日期与来源 3/5，活动时长 8/8。</li><li><strong>千问（qwen3.8-flash）</strong>。已知金额与资金方向 3/4，期限日期与来源 3/5，活动时长 7/8。</li><li><strong>数量</strong>。两家均保留了新样例中的全部 7 项目标数量，覆盖动画、阅读、运动、刻意统计的饮食和耗材。普通早餐的 6 次整理中，5 次省略了随口提到的数量。另有一次把两种早餐各记成了数量。</li></ul>
+<p>日期和期限来源分别核对。例如，模型有时给出正确的某一天，同时把按剩余天数计算的日期当成用户直接说出的日期。模型还曾漏记金额、弄错资金方向、遗漏同时进行的活动或重复给出待办。整理结果可以在详情中修改，原文一直单独保存。</p>
+<h2>用量与费用</h2>
+<ul><li>DeepSeek Flash 共 54,147 输入 tokens、2,568 输出 tokens，保守估算约 ¥0.129。</li><li>千问共 56,918 输入 tokens、4,938 输出 tokens，保守估算约 ¥0.059。</li></ul>
+<p>48 次合计估算约 ¥0.188，按无缓存公开单价计算，DeepSeek 采用高峰价。实际成本随模型、原文、标签、返回长度、缓存和服务商政策变化，由服务商计费。 <a href="https://api-docs.deepseek.com/zh-cn/quick_start/pricing/">DeepSeek 价格</a> · <a href="https://help.aliyun.com/zh/model-studio/qwen3-8-flash">千问价格</a></p>
+<p>离线响应回放另外用于核对客户端解析和保存。上述数量、识别表现及费用均来自本轮联网返回及其实际生效结果。这批短记录只覆盖选定场景。</p>
+</main></body></html>
