@@ -1,27 +1,93 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>且记 · Qieji</title>
-<style>
-:root{color-scheme:light dark;--paper:#fafaf9;--text:#202120;--line:#dededb;--link:#286a50}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#111;--text:#f5f5f5;--line:#333;--link:#aed4c3}}
-:root[data-theme=dark]{color-scheme:dark;--paper:#111;--text:#f5f5f5;--line:#333;--link:#aed4c3}
-:root[data-theme=light]{color-scheme:light}
-body{background:var(--paper);color:var(--text);font:16px/1.75 system-ui,sans-serif;margin:0}
-main{max-width:700px;margin:auto;padding:24px clamp(20px,5vw,42px) 48px}
-h1{font-size:clamp(26px,6vw,40px);line-height:1.25;margin:.45em 0 .85em}
-h2{margin:1.65em 0 .45em;border-top:1px solid var(--line);padding-top:.7em;font-size:1.2rem}
-h3{font-size:1.02rem;margin:1.2em 0 .35em}
-p,ul{margin:.55em 0;overflow-wrap:anywhere}ul{padding-left:1.3em}
-a{color:var(--link);text-underline-offset:.17em}
-nav{margin-bottom:16px}
-</style>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="且记是面向 Android 的本地生活档案。随手记录，按需整理，随时回顾。">
+  <meta name="color-scheme" content="light dark">
+  <title>且记 · Android 本地生活档案</title>
+  <link rel="stylesheet" href="site.css">
 </head>
-<body><main>
-<h1>且记 · Qieji</h1>
-<p>生活不必分类，想到什么，就记下什么。</p>
-<p><a href="https://github.com/Meehoan/qieji-release/releases/tag/v1.0">下载且记 1.0</a></p>
-<ul><li><a href="help.html">使用说明</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="terms.html">用户使用协议</a></li><li><a href="ai-services.html">第三方 AI 服务说明</a></li><li><a href="about.html">关于</a></li><li><a href="changelog.html">更新日志</a></li><li><a href="ai-test-results.html">智能整理实测</a></li><li><a href="third-party-notices.html">第三方组件和许可证</a></li><li><a href="https://github.com/Meehoan/qieji-release/issues">问题反馈</a></li></ul>
-<p>且记由 Meehoan 设计与维护，使用 OpenAI Codex 辅助完成软件开发。</p>
-<p><a href="mailto:meehoan@proton.me">meehoan@proton.me</a></p>
-</main></body></html>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">且</span>且记</a>
+    <nav aria-label="主要导航">
+      <a href="#ai-test">智能整理实测</a>
+      <a href="help.html">使用说明</a>
+      <a href="https://github.com/Meehoan/qieji-release">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-intro">
+        <div>
+          <h1 id="hero-title">记录是目的。</h1>
+          <p class="lede">记账、时长和待办，只是顺便得到的东西。</p>
+        </div>
+        <div class="hero-actions">
+          <div class="actions">
+            <a class="button primary" href="https://github.com/Meehoan/qieji-release/releases/download/v1.0/qieji-1.0.apk">下载且记 1.0 APK</a>
+            <a class="button" href="help.html">交互式使用说明</a>
+          </div>
+          <p class="meta">Android 8.0+ · 免费 · 无广告 <a href="https://github.com/Meehoan/qieji-release/releases/tag/v1.0">发行说明与校验值</a></p>
+        </div>
+      </div>
+      <img class="art hero-art" src="media/qieji-hero.webp" width="1600" height="900" fetchpriority="high" alt="且记宣传图。两部手机分别展示浅色生活概览和深色时间线。">
+    </section>
+
+    <section class="feature" aria-labelledby="organize-title">
+      <div class="feature-text">
+        <h2 id="organize-title">随手记录，按需整理</h2>
+        <p>想到什么，就先记下来。智能整理默认关闭，启用后可通过你配置的第三方 AI 服务提取收支、时长和待办。原文始终保留，结果随时可以核对、修改。</p>
+        <a href="help.html#capture">在使用说明里试一试 <span aria-hidden="true">↗</span></a>
+      </div>
+      <img class="art" src="media/qieji-organize.webp" width="1600" height="900" loading="lazy" decoding="async" alt="智能整理示意，原文下方显示生活事项、关联收支和活动时长。">
+    </section>
+
+    <section class="feature feature-reverse" aria-labelledby="revisit-title">
+      <div class="feature-text">
+        <h2 id="revisit-title">日子过去了，<br>生活还在这里</h2>
+        <p>翻看日历和时间线里的原文，用标签把相关记录串成专题，也可以回顾一段时间的收支和活动。</p>
+        <a href="help.html#review">看看如何回顾生活 <span aria-hidden="true">↗</span></a>
+      </div>
+      <img class="art" src="media/qieji-revisit.webp" width="1600" height="900" loading="lazy" decoding="async" alt="回顾生活示意，展示收支报表、活动时长报表和标签专题。">
+    </section>
+
+    <section class="testing" id="ai-test" aria-labelledby="testing-title">
+      <div class="section-intro">
+        <h2 id="testing-title">智能整理实测</h2>
+        <p>用虚构生活记录核对整理结果，并按模型返回的用量估算费用。不同批次采用不同版本与样本，图中结果只反映对应测试。</p>
+      </div>
+      <div class="test-grid">
+        <article class="test-card">
+          <h3>RC.3 离线回放</h3>
+          <p>用 RC.3 重放 RC.2 联网取得的 160 份原始响应，核对实际生效的整理结果。回放期间没有 API 调用。</p>
+          <a class="chart" href="media/ai-rc3-replay.webp"><img src="media/ai-rc3-replay.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="DeepSeek 和千问依次为：版本生效 79/80、78/80，已知金额正确 24/24、24/24，数量完整 12/20、11/21，期限及来源正确 11/15、5/15，时长正确 16/18、12/18。"></a>
+        </article>
+        <article class="test-card">
+          <h3>RC.2 首轮联网费用</h3>
+          <p>DeepSeek Flash 与千问 <code>qwen-flash</code> 各调用 80 次，共 160 次，合计估算约 ¥0.471。实际扣费由服务商计量。</p>
+          <a class="chart" href="media/ai-rc2-cost.webp"><img src="media/ai-rc2-cost.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="160 次调用估算 0.471 元，其中 DeepSeek 约 0.423 元，千问约 0.048 元，本轮授权上限 4 元。"></a>
+        </article>
+      </div>
+      <div class="formal">
+        <div>
+          <h3>1.0 正式版 · 48 次联网实测</h3>
+          <p>DeepSeek Flash 与千问 <code>qwen3.8-flash</code> 各 24 次，48 份结果均生效，合计估算约 ¥0.188。实际费用随使用情况变化。</p>
+        </div>
+        <a class="button" href="ai-test-results.html">阅读完整实测报告</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>且记由 Meehoan 设计与维护，使用 OpenAI Codex 辅助完成软件开发。</p>
+    <nav aria-label="政策与反馈">
+      <a href="privacy.html">隐私政策</a><a href="terms.html">用户协议</a><a href="ai-services.html">第三方 AI 服务说明</a>
+      <a href="https://github.com/Meehoan/qieji-release/issues">问题反馈</a><a href="mailto:meehoan@proton.me">电子邮件</a>
+      <a href="about.html">关于</a><a href="changelog.html">更新日志</a><a href="third-party-notices.html">第三方组件和许可证</a>
+    </nav>
+  </footer>
+</body>
+</html>

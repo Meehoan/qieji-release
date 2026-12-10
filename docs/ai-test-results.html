@@ -1,30 +1,29 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>且记 1.0 智能整理实测</title>
-<style>
-:root{color-scheme:light dark;--paper:#fafaf9;--text:#202120;--line:#dededb;--link:#286a50}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#111;--text:#f5f5f5;--line:#333;--link:#aed4c3}}
-:root[data-theme=dark]{color-scheme:dark;--paper:#111;--text:#f5f5f5;--line:#333;--link:#aed4c3}
-:root[data-theme=light]{color-scheme:light}
-body{background:var(--paper);color:var(--text);font:16px/1.75 system-ui,sans-serif;margin:0}
-main{max-width:700px;margin:auto;padding:24px clamp(20px,5vw,42px) 48px}
-h1{font-size:clamp(26px,6vw,40px);line-height:1.25;margin:.45em 0 .85em}
-h2{margin:1.65em 0 .45em;border-top:1px solid var(--line);padding-top:.7em;font-size:1.2rem}
-h3{font-size:1.02rem;margin:1.2em 0 .35em}
-p,ul{margin:.55em 0;overflow-wrap:anywhere}ul{padding-left:1.3em}
-a{color:var(--link);text-underline-offset:.17em}
-nav{margin-bottom:16px}
-</style>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>智能整理实测报告 · 且记</title>
+  <link rel="stylesheet" href="site.css">
 </head>
-<body><main><nav><a href="index.html">且记发行文档</a></nav>
-<h1>且记 1.0 智能整理实测</h1>
-<p>2026 年 12 月 10 日，用正式签名的且记 1.0（109）在 Android 15 模拟器上测试。两家服务各整理 24 条虚构生活记录，其中 12 条用于复测，12 条是在本轮首次调用模型前标注的新样例。共 48 次联网调用，全部生成生效版本。</p>
-<h2>整理表现</h2>
-<ul><li><strong>DeepSeek Flash（deepseek-flash）</strong>。已知金额与资金方向 3/4，期限日期与来源 3/5，活动时长 8/8。</li><li><strong>千问（qwen3.8-flash）</strong>。已知金额与资金方向 3/4，期限日期与来源 3/5，活动时长 7/8。</li><li><strong>数量</strong>。两家均保留了新样例中的全部 7 项目标数量，覆盖动画、阅读、运动、刻意统计的饮食和耗材。普通早餐的 6 次整理中，5 次省略了随口提到的数量。另有一次把两种早餐各记成了数量。</li></ul>
-<p>日期和期限来源分别核对。例如，模型有时给出正确的某一天，同时把按剩余天数计算的日期当成用户直接说出的日期。模型还曾漏记金额、弄错资金方向、遗漏同时进行的活动或重复给出待办。整理结果可以在详情中修改，原文一直单独保存。</p>
-<h2>用量与费用</h2>
-<ul><li>DeepSeek Flash 共 54,147 输入 tokens、2,568 输出 tokens，保守估算约 ¥0.129。</li><li>千问共 56,918 输入 tokens、4,938 输出 tokens，保守估算约 ¥0.059。</li></ul>
-<p>48 次合计估算约 ¥0.188，按无缓存公开单价计算，DeepSeek 采用高峰价。实际成本随模型、原文、标签、返回长度、缓存和服务商政策变化，由服务商计费。 <a href="https://api-docs.deepseek.com/zh-cn/quick_start/pricing/">DeepSeek 价格</a> · <a href="https://help.aliyun.com/zh/model-studio/qwen3-8-flash">千问价格</a></p>
-<p>离线响应回放另外用于核对客户端解析和保存。上述数量、识别表现及费用均来自本轮联网返回及其实际生效结果。这批短记录只覆盖选定场景。</p>
-</main></body></html>
+<body>
+  <header class="wrap top"><a class="brand" href="./"><span class="mark" aria-hidden="true">且</span>且记首页</a></header>
+  <main class="wrap report">
+    <h1>且记 1.0 智能整理实测报告</h1>
+    <p>2026 年 12 月 9 日至 10 日。测试均使用虚构生活记录。RC.2 进行 160 次联网调用，RC.3 离线回放这 160 份原始响应，正式版 1.0 另做 48 次联网实测。</p>
+    <h2>RC.2 首轮联网</h2>
+    <p>每家测试 60 条不同记录，包括开发集 40 条与盲测 20 条，另选 10 条各复测两次。两家均关闭思考模式。隔离 Android 15 模拟器运行签名候选包的正式整理链路，160 次请求各发送一次并收到模型响应。</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="测试数据表"><table><thead><tr><th scope="col">用量</th><th scope="col">DeepSeek Flash（<code>deepseek-flash</code>）</th><th scope="col">千问（<code>qwen-flash</code>）</th></tr></thead><tbody><tr><th scope="row">联网调用</th><td>80</td><td>80</td></tr><tr><th scope="row">整理版本生效</th><td>79/80</td><td>70/80</td></tr><tr><th scope="row">输入 tokens</th><td>181,831</td><td>197,520</td></tr><tr><th scope="row">输出 tokens</th><td>7,389</td><td>12,359</td></tr><tr><th scope="row">保守估算</th><td>¥0.422774</td><td>¥0.048207</td></tr></tbody></table></div>
+    <p>合计估算 <strong>¥0.470981</strong>，授权预算上限 ¥4.00。估算按模型返回用量和公开无缓存、高峰单价计算，实际扣费由服务商计量。正式版默认为 <code>qwen3.8-flash</code>，本批使用的是 <code>qwen-flash</code>。 <a href="https://api-docs.deepseek.com/zh-cn/quick_start/pricing/">DeepSeek 计费</a> · <a href="https://help.aliyun.com/zh/model-studio/qwen-flash">千问 `qwen-flash` 计费</a></p>
+    <h2>RC.3 离线回放与首轮对照</h2>
+    <p>用 RC.3 重放同一批 160 份原始响应，沿用原文、日期和功能范围，通过 Android 解析、数据库保存及生效流程。回放时标签解析留空，避免不同标签目录影响字段比较。期间没有联网请求，标注与模型响应均保持原样。</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="测试数据表"><table><thead><tr><th scope="col">指标</th><th scope="col">RC.2 联网 DeepSeek</th><th scope="col">RC.2 联网千问</th><th scope="col">RC.3 回放 DeepSeek</th><th scope="col">RC.3 回放千问</th></tr></thead><tbody><tr><th scope="row">整理版本生效</th><td>79/80</td><td>70/80</td><td>79/80</td><td>78/80</td></tr><tr><th scope="row">已知金额正确</th><td>24/24</td><td>18/24</td><td>24/24</td><td>24/24</td></tr><tr><th scope="row">未知金额正确保留</th><td>2/4</td><td>1/4</td><td>2/4</td><td>2/4</td></tr><tr><th scope="row">数量完整</th><td>12/20</td><td>11/21</td><td>12/20</td><td>11/21</td></tr><tr><th scope="row">确定期限及来源正确</th><td>9/15</td><td>2/15</td><td>11/15</td><td>5/15</td></tr><tr><th scope="row">无日期待办正确保留</th><td>4/6</td><td>6/8</td><td>4/6</td><td>6/8</td></tr><tr><th scope="row">活动时长正确</th><td>14/18</td><td>4/18</td><td>16/18</td><td>12/18</td></tr><tr><th scope="row">收支事项漏记 / 误记</th><td>2 / 1</td><td>9 / 12</td><td>2 / 1</td><td>2 / 15</td></tr><tr><th scope="row">数量漏记 / 误记</th><td>8 / 3</td><td>10 / 8</td><td>8 / 3</td><td>10 / 10</td></tr><tr><th scope="row">期限漏记 / 误记</th><td>8 / 6</td><td>15 / 32</td><td>6 / 4</td><td>12 / 41</td></tr><tr><th scope="row">时长漏记 / 误记</th><td>4 / 0</td><td>14 / 3</td><td>2 / 0</td><td>6 / 5</td></tr></tbody></table></div>
+    <p>与首轮相比，RC.3 多采纳了 22 项符合标注的结果。仍有三份带语法错误或重复键的响应整体失败，一些先前因格式不兼容未被采纳的错误事项也进入了记录，千问的额外待办尤其明显。金额分母为已知交易金额，数量核对数值与单位，期限核对日期和来源，时长使用净秒数。逐条判定允许使用冻结语料的等价备选答案，因此两家模型的少数分母不同。同一字段错值可同时产生一次漏记和一次误记。</p>
+    <h2>正式版 1.0 独立联网实测</h2>
+    <p>用正式签名的且记 1.0（109）在 Android 15 模拟器上测试。每家各 24 条，包括 12 条代表性旧样例和 12 条独立新盲测。共 48 次联网调用、48 份回复，均进入生效版本，没有重试。千问使用 <code>qwen3.8-flash</code>，数量按本轮新样例的目标项计。</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="测试数据表"><table><thead><tr><th scope="col">指标</th><th scope="col">DeepSeek Flash（<code>deepseek-flash</code>）</th><th scope="col">千问（<code>qwen3.8-flash</code>）</th></tr></thead><tbody><tr><th scope="row">已知金额与资金方向</th><td>3/4</td><td>3/4</td></tr><tr><th scope="row">期限日期</th><td>4/5</td><td>3/5</td></tr><tr><th scope="row">期限日期及来源</th><td>3/5</td><td>3/5</td></tr><tr><th scope="row">活动时长</th><td>8/8</td><td>7/8</td></tr><tr><th scope="row">新样例目标数量</th><td>7/7</td><td>7/7</td></tr><tr><th scope="row">输入 tokens</th><td>54,147</td><td>56,918</td></tr><tr><th scope="row">输出 tokens</th><td>2,568</td><td>4,938</td></tr><tr><th scope="row">保守估算</th><td>¥0.128838</td><td>¥0.058880</td></tr></tbody></table></div>
+    <p>两家在这批样例中都保留了目标数量。普通早餐和卷饼的 6 次整理里，5 次省略了随口提到的数量。千问有一次额外提取两项早餐数量，DeepSeek 有一次在运动记录里附带了饮水量。也观察到漏记金额、资金方向偏差、遗漏同时进行的活动和额外待办。整理结果可以在详情中修改，原文始终单独保存。</p>
+    <p>正式版 48 次合计估算 <strong>¥0.187718</strong>。这些金额对应测试记录，实际费用随模型、文本长度、标签、缓存和服务商政策变化。各批次的样本、模型和部分指标口径不同，结果只描述相应测试范围。 <a href="https://api-docs.deepseek.com/zh-cn/quick_start/pricing/">DeepSeek 计费</a> · <a href="https://help.aliyun.com/zh/model-studio/qwen3-8-flash">千问 `qwen3.8-flash` 计费</a></p>
+  </main>
+</body>
+</html>
