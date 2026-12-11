@@ -41,6 +41,6 @@
 
 文档随应用版本更新。需重新取得同意时，联网功能会重新提示。正式发行入口和相关文档也可在官方仓库查阅。
 
-作者及维护者：Meehoan  
+作者及维护者：西顾  
 联系邮箱：[meehoan@proton.me](mailto:meehoan@proton.me)  
 官方项目：[Meehoan/qieji-release](https://github.com/Meehoan/qieji-release)

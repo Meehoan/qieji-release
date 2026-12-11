@@ -42,7 +42,7 @@ Android 8.0 及以上 · 免费 · 无广告 · 暂不接受捐赠
 
 [隐私政策](PRIVACY.md) · [用户协议](TERMS.md) · [第三方 AI 服务说明](AI_SERVICES.md) · [更新日志](CHANGELOG.md) · [第三方组件和许可证](THIRD_PARTY_NOTICES.md)
 
-且记由 Meehoan 设计与维护，使用 OpenAI Codex 辅助完成软件开发。
+且记由 西顾 设计与维护，使用 OpenAI Codex 辅助完成软件开发。
 
 [公开问题反馈](https://github.com/Meehoan/qieji-release/issues) · [电子邮件](mailto:meehoan@proton.me) · [关于且记](ABOUT.md)
 

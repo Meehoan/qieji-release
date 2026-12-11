@@ -10,5 +10,5 @@
 
 开发及测试工具不随 APK 分发。DeepSeek 和阿里云百炼通过 HTTPS 接口连接，安装包不包含它们的 SDK。应用使用设备系统字体，随包提供且记标识和使用帮助。
 
-作者及维护者：Meehoan  
+作者及维护者：西顾  
 联系邮箱：[meehoan@proton.me](mailto:meehoan@proton.me)

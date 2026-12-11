@@ -42,6 +42,6 @@ API 费用由服务商按你的账户结算。且记的月度预算用于管理�
 
 公开反馈请用脱敏复现样例。个人信息处理可查阅[隐私政策](docs/privacy.html)。
 
-作者及维护者：Meehoan  
+作者及维护者：西顾  
 联系邮箱：[meehoan@proton.me](mailto:meehoan@proton.me)  
 官方项目：[Meehoan/qieji-release](https://github.com/Meehoan/qieji-release)
