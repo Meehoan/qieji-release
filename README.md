@@ -6,6 +6,8 @@
 
 **[下载且记 1.0 APK](https://github.com/Meehoan/qieji-release/releases/download/v1.0/qieji-1.0.apk)** · **[打开交互式使用说明](https://meehoan.github.io/qieji-release/help.html)** · [SHA-256 与发行说明](https://github.com/Meehoan/qieji-release/releases/tag/v1.0)
 
+[查看 1.1 使用帮助（预览）](https://meehoan.github.io/qieji-release/help-1.1.html) · 当前正式版请参考上方的 1.0 使用说明。
+
 Android 8.0 及以上 · 免费 · 无广告 · 暂不接受捐赠
 
 ![且记产品头图，展示生活概览和深色时间线](docs/media/qieji-hero.webp)
