@@ -8,19 +8,19 @@
 
 Android 8.0 及以上 · 免费 · 无广告 · 暂不接受捐赠
 
-![且记 1.1 首页和明细实截图](docs/media/qieji-hero.webp)
+![且记 1.1 浅色与深色中文时间线](docs/media/qieji-hero.webp)
 
 ## 智能整理，按需开启
 
 用一句话记下一天。启用智能整理后，可以用自己配置的 DeepSeek 开放平台或阿里云百炼服务提取收支、活动时长和待办。原文始终保留，整理结果由你核对和修改。手动记录和日记支持离线使用。
 
-![且记 1.1 记录明细实截图](docs/media/qieji-organize.webp)
+![且记 1.1 记录明细和记账流水](docs/media/qieji-organize.webp)
 
 ## 日子过去了，生活还在这里
 
 沿着日历和时间线读回当时的原文，或用标签把相关记录串成专题。收支和时长报表也可以按日期或标签回顾。
 
-![且记 1.1 日历回顾实截图](docs/media/qieji-revisit.webp)
+![且记 1.1 日历回顾、收支报表与活动时长](docs/media/qieji-revisit.webp)
 
 ## 智能整理实测
 
