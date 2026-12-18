@@ -4,25 +4,23 @@
 
 且记是面向 Android 的本地生活档案。想到什么，就先记下来。
 
-**[下载且记 1.0 APK](https://github.com/Meehoan/qieji-release/releases/download/v1.0/qieji-1.0.apk)** · **[打开交互式使用说明](https://meehoan.github.io/qieji-release/help.html)** · [SHA-256 与发行说明](https://github.com/Meehoan/qieji-release/releases/tag/v1.0)
-
-[查看 1.1 使用帮助（预览）](https://meehoan.github.io/qieji-release/help-1.1.html) · 当前正式版请参考上方的 1.0 使用说明。
+**[下载且记 1.1 APK](https://github.com/Meehoan/qieji-release/releases/download/v1.1/qieji-1.1.apk)** · **[打开交互式使用说明](https://meehoan.github.io/qieji-release/help-1.1.html)** · [SHA-256 与发行说明](https://github.com/Meehoan/qieji-release/releases/tag/v1.1)
 
 Android 8.0 及以上 · 免费 · 无广告 · 暂不接受捐赠
 
-![且记产品头图，展示生活概览和深色时间线](docs/media/qieji-hero.webp)
+![且记 1.1 首页和明细实截图](docs/media/qieji-hero.webp)
 
 ## 智能整理，按需开启
 
 用一句话记下一天。启用智能整理后，可以用自己配置的 DeepSeek 开放平台或阿里云百炼服务提取收支、活动时长和待办。原文始终保留，整理结果由你核对和修改。手动记录和日记支持离线使用。
 
-![智能整理示意，原文下方显示生活事项、关联收支和活动时长](docs/media/qieji-organize.webp)
+![且记 1.1 记录明细实截图](docs/media/qieji-organize.webp)
 
 ## 日子过去了，生活还在这里
 
 沿着日历和时间线读回当时的原文，或用标签把相关记录串成专题。收支和时长报表也可以按日期或标签回顾。
 
-![回顾生活示意，展示收支报表、活动时长报表和标签专题](docs/media/qieji-revisit.webp)
+![且记 1.1 日历回顾实截图](docs/media/qieji-revisit.webp)
 
 ## 智能整理实测
 
