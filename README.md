@@ -4,7 +4,7 @@
 
 且记是面向 Android 的本地生活档案。想到什么，就先记下来。
 
-**[下载且记 1.1 APK](https://github.com/Meehoan/qieji-release/releases/download/v1.1/qieji-1.1.apk)** · **[打开交互式使用说明](https://meehoan.github.io/qieji-release/help-1.1.html)** · [SHA-256 与发行说明](https://github.com/Meehoan/qieji-release/releases/tag/v1.1)
+**[下载且记 1.2 APK](https://github.com/Meehoan/qieji-release/releases/download/v1.2/qieji-1.2.apk)** · **[打开交互式使用说明](https://meehoan.github.io/qieji-release/help-1.1.html)** · [SHA-256 与发行说明](https://github.com/Meehoan/qieji-release/releases/tag/v1.2)
 
 Android 8.0 及以上 · 免费 · 无广告 · 暂不接受捐赠
 
