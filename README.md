@@ -4,11 +4,25 @@
 
 且记是面向 Android 的本地生活档案。想到什么，就先记下来。
 
-**[下载且记 1.2 APK](https://github.com/Meehoan/qieji-release/releases/download/v1.2/qieji-1.2.apk)** · **[打开交互式使用说明](https://meehoan.github.io/qieji-release/help-1.1.html)** · [SHA-256 与发行说明](https://github.com/Meehoan/qieji-release/releases/tag/v1.2)
+**[下载且记 1.3 APK](https://github.com/Meehoan/qieji-release/releases/download/v1.3/qieji-1.3.apk)** · **[查看使用帮助](https://meehoan.github.io/qieji-release/help-1.3.html)** · [SHA-256 与发行说明](https://github.com/Meehoan/qieji-release/releases/tag/v1.3)
 
 Android 8.0 及以上 · 免费 · 无广告 · 暂不接受捐赠
 
 ![且记 1.1 浅色与深色中文时间线](docs/media/qieji-hero.webp)
+
+## 1.3 新版
+
+- 统一生活、记账、时长和待办四页顶栏、筛选、底部操作、搜索动画及右侧菜单，保留深浅色和时间氛围。
+- 新增物件追踪：从流水加入或独立创建，显示已用天数和日均成本；候选仅在物件页确认，不重复记账。
+- 记账显示可比较的上次购买价格，项目明细支持金额排序，标签筛选只展示当前范围有数据的标签，借出不计入支出及预算。
+- 新增桌面「且记·今天」小组件和有明确时间的待办通知；系统权限、省电策略及设备状态可能影响提醒准时性。
+- 修复桌面小组件和开启历史价格后记账明细可能闪退；金额更正唯一对应时保留手工标签、评价与原流水；检查更新展示本版说明。
+
+以下为功能一致的 129 验收版实拍，使用虚构示例。
+
+<img src="docs/media/qieji-13-life.png" width="23%" alt="生活"> <img src="docs/media/qieji-13-ledger.png" width="23%" alt="记账"> <img src="docs/media/qieji-13-objects.png" width="23%" alt="物件"> <img src="docs/media/qieji-13-drawer.png" width="23%" alt="深色菜单">
+
+建议更新前导出本地档案，妥善保存云备份恢复密钥。通知可能延迟或无法送达，不宜作为重要紧急事项唯一提醒。新版档案含物件数据，不建议降级后直接恢复。
 
 ## 智能整理，按需开启
 
