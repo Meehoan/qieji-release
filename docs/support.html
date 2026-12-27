@@ -43,6 +43,11 @@
     .projects a { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); color: var(--fg); text-decoration: none; font-size: 15px; }
     .projects a:hover { color: var(--accent); }
     .projects small { color: var(--muted); font-size: 12px; }
+    .projects .project-pair { display: flex; align-items: center; gap: 12px; border-bottom: 1px solid var(--line); }
+    .projects .project-pair a { border-bottom: 0; }
+    .projects .project-pair a:first-child { flex: 1; min-width: 0; gap: 10px; }
+    .projects .project-pair .alternate { flex: none; color: var(--muted); font-size: 12px; }
+    .projects .project-pair .alternate:hover { color: var(--accent); }
   </style>
 </head>
 <body>
@@ -59,6 +64,11 @@
       <a href="https://meehoan.github.io/qieji-release/">且记 <small>官方网站 ↗</small></a>
       <a href="https://meehoan.github.io/pure-calculator-release/">纯计算器 <small>官方网站 ↗</small></a>
       <a href="https://ruler.rth1.xyz/">尺子 <small>在线使用 ↗</small></a>
+      <a href="https://github.com/Meehoan/dafeiyu-timer/releases/latest">大肥鱼番茄钟 <small>下载 ↗</small></a>
+      <div class="project-pair">
+        <a href="https://zzzsleepai.site/shelpdf/index.html">PDF 去水印 <small>在线使用 ↗</small></a>
+        <a class="alternate" href="https://shel.meehoan.workers.dev/tools/pdf/" aria-label="PDF 去水印备用入口">备用 ↗</a>
+      </div>
     </nav>
   </main>
 </body>
