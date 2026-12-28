@@ -4,11 +4,18 @@
 
 且记是面向 Android 的本地生活档案。想到什么，就先记下来。
 
-**[下载且记 1.4.1 APK](https://github.com/Meehoan/qieji-release/releases/download/v1.4.1/qieji-1.4.1.apk)** · **[查看使用帮助](https://meehoan.github.io/qieji-release/help.html)** · [SHA-256 与发行说明](https://github.com/Meehoan/qieji-release/releases/tag/v1.4.1)
+**[下载且记 1.4.2 APK](https://github.com/Meehoan/qieji-release/releases/download/v1.4.2/qieji-1.4.2.apk)** · **[查看使用帮助](https://meehoan.github.io/qieji-release/help.html)** · [SHA-256 与发行说明](https://github.com/Meehoan/qieji-release/releases/tag/v1.4.2)
 
 Android 8.0 及以上 · 免费 · 无广告 · 暂不接受捐赠
 
 ![且记 1.1 浅色与深色中文时间线](docs/media/qieji-hero.webp)
+
+## 1.4.2 维护更新
+
+- 修复为已有手动标签的生活记录补入明确金额后，无法采用新整理结果的问题；能够唯一对应时保留手动标签。
+- 手动补充到生活记录的待办和记账不再单独生成评价；原评价与数据保留。
+
+本次不改变备份格式或 AI 整理机制。更新前建议备份。
 
 ## 1.4.1 维护更新
 
