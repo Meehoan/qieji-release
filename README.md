@@ -4,13 +4,22 @@
 
 且记是面向 Android 的本地生活档案。想到什么，就先记下来。
 
-**[下载且记 1.4 APK](https://github.com/Meehoan/qieji-release/releases/download/v1.4/qieji-1.4.apk)** · **[查看使用帮助](https://meehoan.github.io/qieji-release/help.html)** · [SHA-256 与发行说明](https://github.com/Meehoan/qieji-release/releases/tag/v1.4)
+**[下载且记 1.4.1 APK](https://github.com/Meehoan/qieji-release/releases/download/v1.4.1/qieji-1.4.1.apk)** · **[查看使用帮助](https://meehoan.github.io/qieji-release/help.html)** · [SHA-256 与发行说明](https://github.com/Meehoan/qieji-release/releases/tag/v1.4.1)
 
 Android 8.0 及以上 · 免费 · 无广告 · 暂不接受捐赠
 
 ![且记 1.1 浅色与深色中文时间线](docs/media/qieji-hero.webp)
 
-## 1.4 新版
+## 1.4.1 维护更新
+
+- 修复档案恢复确认期间新增或编辑的记录可能被覆盖的问题；档案发生变化时提示重新选择备份。
+- 修复订阅续费期次及自动续费待办的一致性问题。
+- 优化桌面小部件的预算、待办、颜色与文字层次，改善窄屏、大字号下的订阅卡片。
+- 明确提示本地 JSON 档案导出未加密，请妥善保管；云备份加密方式不变。
+
+升级前建议保留本地备份。此版本不改变备份格式或 AI 整理机制。
+
+## 1.4 主要功能
 
 - 新增生活色谱：按年、月查看好评、中评、差评；一天的多种评价按比例显示，点击日期回顾原始记录。
 - 物品档案升级：统一卡片，62款可选图案及配色，支持编辑、出售金额、停用和归档；日均成本不为负，保留原流水。
