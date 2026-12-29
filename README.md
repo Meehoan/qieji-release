@@ -4,11 +4,20 @@
 
 且记是面向 Android 的本地生活档案。想到什么，就先记下来。
 
-**[下载且记 1.4.2 APK](https://github.com/Meehoan/qieji-release/releases/download/v1.4.2/qieji-1.4.2.apk)** · **[查看使用帮助](https://meehoan.github.io/qieji-release/help.html)** · [SHA-256 与发行说明](https://github.com/Meehoan/qieji-release/releases/tag/v1.4.2)
+**[下载且记 1.4.3 APK](https://github.com/Meehoan/qieji-release/releases/download/v1.4.3/qieji-1.4.3.apk)** · **[查看使用帮助](https://meehoan.github.io/qieji-release/help.html)** · [SHA-256 与发行说明](https://github.com/Meehoan/qieji-release/releases/tag/v1.4.3)
 
 Android 8.0 及以上 · 免费 · 无广告 · 暂不接受捐赠
 
 ![且记 1.1 浅色与深色中文时间线](docs/media/qieji-hero.webp)
+
+## 1.4.3 维护更新
+
+- 桌面小部件未设置或停用预算时，改为显示所选期间的收入与支出，不再显示零元预算。
+- 日期不详的生活记录按首次记录日期参与时间线、日历、搜索和统计；详情仍保留日期不详的说明，可补充正确日期。
+- 恢复生活首页待办下方的轻提醒，缺少必要日期或金额等信息时可补充或忽略。
+- 订阅自动加入待办改为到达所选提前 1、3 或 7 天时才创建，避免提前数月占据待办列表；通知仍按设定时间执行。
+
+本次不改变备份格式或 AI 整理机制。更新前建议备份。
 
 ## 1.4.2 维护更新
 
